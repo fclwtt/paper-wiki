@@ -1,0 +1,11 @@
+# Obsidian workspace (个人配置不提交)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
